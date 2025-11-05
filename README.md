@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementation.
 
+<a href="https://glama.ai/mcp/servers/@Pankhur/public-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Pankhur/public-mcp/badge" alt="Public Server MCP server" />
+</a>
+
 ## Installation
 
 ### Using uvx (Recommended)
